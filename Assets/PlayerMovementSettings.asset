@@ -12,14 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 061055a4fc5dc9e42bb8fd7852f3f2e4, type: 3}
   m_Name: PlayerMovementSettings
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovementSettings
-  maxSpeed: 8
+  maxSpeed: 5
   groundAcceleration: 70
   groundDeceleration: 90
   airControl: 0.65
-  jumpVelocity: 14
+  jumpVelocity: 10
   coyoteTime: 0.1
   jumpBufferTime: 0.1
-  jumpCutMultiplier: 0.5
+  jumpCutMultiplier: 0.4
   riseGravityScale: 3
   fallGravityScale: 4.5
   maxFallSpeed: 25
